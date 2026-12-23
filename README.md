@@ -4,7 +4,7 @@ A modular, RESTful backend API for an E-Commerce platform built with **ASP.NET C
 
 ---
 
-## ✨ Key Features
+##Key Features
 
 - **Customer & Address Management** – Registration, profile updates, and multiple shipping addresses per customer.
 - **Product Catalog** – Category and product management with stock tracking (`StockQuantity`).
@@ -18,7 +18,7 @@ A modular, RESTful backend API for an E-Commerce platform built with **ASP.NET C
 
 ---
 
-## 🛠️ Tech Stack
+##Tech Stack
 
 | Category            | Technology                                                                    |
 | ------------------- | ----------------------------------------------------------------------------- |
@@ -31,7 +31,7 @@ A modular, RESTful backend API for an E-Commerce platform built with **ASP.NET C
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 ECommerceApp/
@@ -52,7 +52,7 @@ ECommerceApp/
 
 ---
 
-## 🔗 Core API Endpoints Overview
+## Core API Endpoints Overview
 
 ### Cancellations (`/api/Cancellations`)
 
@@ -81,7 +81,7 @@ ECommerceApp/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -118,7 +118,7 @@ ECommerceApp/
 
 ---
 
-## 👨‍💻 Author
+## Author
 
-**Akbarshoh Xaydarov**  
+**Akbarshoh Xaydaliyev**  
 GitHub: [@Akbarshoh2602](https://github.com/Akbarshoh2602)
