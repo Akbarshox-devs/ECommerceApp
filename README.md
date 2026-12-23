@@ -120,5 +120,5 @@ ECommerceApp/
 
 ## Author
 
-**Akbarshoh Xaydaliyev**  
-GitHub: [@Akbarshoh2602](https://github.com/Akbarshoh2602)
+**Akbarshox Xaydaraliyev*
+GitHub: [@Akbarshox-devs](https://github.com/Akbarshox-devs)
