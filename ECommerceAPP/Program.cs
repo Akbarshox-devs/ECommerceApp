@@ -50,6 +50,9 @@ namespace ECommerceApp
             // Registering the EmailService
             builder.Services.AddScoped<EmailService>();
 
+            // Registering the CancellationService
+            builder.Services.AddScoped<CancellationService>();
+
             // Register Background Service
             builder.Services.AddHostedService<PendingPaymentService>();
 
