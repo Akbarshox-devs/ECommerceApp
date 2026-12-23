@@ -53,7 +53,13 @@ namespace ECommerceApp
             // Registering the CancellationService
             builder.Services.AddScoped<CancellationService>();
 
-            // Register Background Service
+            // Registering the RefundService
+            builder.Services.AddScoped<RefundService>();
+
+            // Register Refund Processing Background Service
+            builder.Services.AddHostedService<RefundProcessingBackgroundService>();
+
+            // Register Payment Background Service
             builder.Services.AddHostedService<PendingPaymentService>();
 
             var app = builder.Build();
